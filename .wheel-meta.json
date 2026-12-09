@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1157,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernearme-com-106",
+  "project": "home-loan-brokers-australia-what-to-expect-72556044679d070b2b9f",
+  "parent_t1_ref": "homeloanbrokernearme-com-152",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernearme.com.au",
+  "primary_kw": "home loan brokers australia what to expect",
+  "intended_url": "https://aumedia.neocities.org/home-loan-brokers-australia-what-to-expect-72556044679d070b2b9f/",
+  "tier": "T2",
+  "writeback_nonce": "652e56a1c95633aa",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/homeloanbrokernearme-com-152/",
+      "anchor": "Home Loan Brokers Australia Checklist: Australia Checklist",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
